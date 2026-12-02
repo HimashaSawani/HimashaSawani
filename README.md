@@ -78,8 +78,16 @@ An audio classification project using UrbanSound8K, comparing a neural network i
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ---
+## 🌐 Personal Portfolio
+
+Explore my software engineering projects, AI/ML applications,
+research, technical skills, and professional experience.
+
+[![Visit Portfolio](https://img.shields.io/badge/Visit%20Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://himashasawani.github.io/)
+
 
 ### Let's Connect
+
 
 I'm interested in collaborating on thoughtful AI products, machine learning research, and software engineering projects.
 
